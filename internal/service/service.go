@@ -637,7 +637,7 @@ func (s *Service) RequisitionMaterial(materialID, shiftID string, quantity int) 
 		return nil
 	})
 	if err != nil {
-		return nil, fmt.Errorf("requisition material: %v", err)
+		return nil, fmt.Errorf("requisition material: %w", err)
 	}
 	return result, nil
 }
